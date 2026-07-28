@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# PlatformIO build artifacts
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Editor / OS
+.vscode/ipch/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
